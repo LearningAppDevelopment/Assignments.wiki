@@ -1,9 +1,19 @@
-## # Course Books
+##  Course Books
 
 
 * [Wiley: HTML and CSS]( https://www.dropbox.com/s/bwnqmm4d0lhi2w2/Wiley.HTML.and.CSS.Oct.2011.pdf?dl=0)
 
-### # CSS 3 Assignments 
+* [Smarter Way to Learn JavaScript](https://www.dropbox.com/s/piq2piqrwbo80y0/Smarter%20way%20to%20learn%20Javascript.pdf?dl=0)
+
+# JavaScript Assignments
+
+* [JS Lab 1 Chapter 1](https://www.dropbox.com/s/qjs7vb0m1ygs1mw/JS_Lab1_Chapter_1.zip?dl=0)
+
+* [JS Lab 2 Chapter 2.](https://www.dropbox.com/s/chstf6r6hp0uyy9/JS_Lab_2_Chapter_2.zip?dl=0)
+
+* [JS Lab  3Chapter 3,4,5,6,7](https://www.dropbox.com/s/wdod3ezqwxncxd2/JS_Lab3_Chapters_3%2C4%2C5%2C6%2C7.zip?dl=0)
+
+# CSS 3 Assignments 
 
  * [Chapter 10 Introducing CSS](https://www.dropbox.com/s/yodgw4xygdrkun9/Chapter%2010%20%28Intro%29Assignment.rar?dl=0)
 
@@ -15,7 +25,7 @@
 
 * [Chapter 14 List, Table and Forms](https://www.dropbox.com/s/1i6uxh6f7wz3prt/Chapter14%28List_Table_Forms%29Assignments.rar?dl=0)
 
-### # HTML 5 Assignments 
+ # HTML 5 Assignments 
 
 * [Chapter 1](https://www.dropbox.com/s/gwahy7k7ki9a62j/PageStructure.png?dl=0)
 
