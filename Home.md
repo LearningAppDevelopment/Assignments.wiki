@@ -7,11 +7,13 @@
 
 # JavaScript Assignments
 
-* [JS Lab 1 Chapter 1](https://www.dropbox.com/s/qjs7vb0m1ygs1mw/JS_Lab1_Chapter_1.zip?dl=0)
+* [JS Lab 1 Chapter 1] (https://www.dropbox.com/s/qjs7vb0m1ygs1mw/JS_Lab1_Chapter_1.zip?dl=0)
 
-* [JS Lab 2 Chapter 2.](https://www.dropbox.com/s/chstf6r6hp0uyy9/JS_Lab_2_Chapter_2.zip?dl=0)
+* [JS Lab 2 Chapter 2] (https://www.dropbox.com/s/chstf6r6hp0uyy9/JS_Lab_2_Chapter_2.zip?dl=0)
 
-* [JS Lab  3Chapter 3,4,5,6,7](https://www.dropbox.com/s/wdod3ezqwxncxd2/JS_Lab3_Chapters_3%2C4%2C5%2C6%2C7.zip?dl=0)
+* [JS Lab 3 Chapter 3, 4, 5, 6 & 7](https://www.dropbox.com/s/wdod3ezqwxncxd2/JS_Lab3_Chapters_3%2C4%2C5%2C6%2C7.zip?dl=0)
+
+* [JS Lab 4 Chapter 8, 9, 10 & 11]()
 
 # CSS 3 Assignments 
 
