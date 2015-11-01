@@ -17,7 +17,7 @@
 
 * [JS Lab 4 Chapter 8, 9, 10 & 11] (https://www.dropbox.com/s/rhzxkey02le2e8i/JSLab4_ForStudents.zip?dl=0)
 
-# CSS 3 Assignments 
+#CSS3 Assignments 
 
  * [Chapter 10 Introducing CSS](https://www.dropbox.com/s/yodgw4xygdrkun9/Chapter%2010%20%28Intro%29Assignment.rar?dl=0)
 
@@ -29,7 +29,7 @@
 
 * [Chapter 14 List, Table and Forms](https://www.dropbox.com/s/1i6uxh6f7wz3prt/Chapter14%28List_Table_Forms%29Assignments.rar?dl=0)
 
- # HTML 5 Assignments 
+ #HTML5 Assignments 
 
 * [Chapter 1](https://www.dropbox.com/s/gwahy7k7ki9a62j/PageStructure.png?dl=0)
 
