@@ -5,6 +5,8 @@
 
 * [Smarter Way to Learn JavaScript](https://www.dropbox.com/s/piq2piqrwbo80y0/Smarter%20way%20to%20learn%20Javascript.pdf?dl=0)
 
+* [Git Essentials] (https://www.dropbox.com/s/j5p79h9s2w2t7vw/Git%20Essentials.pdf?dl=0)
+
 # JavaScript Assignments
 
 * [JS Lab 1 Chapter 1] (https://www.dropbox.com/s/qjs7vb0m1ygs1mw/JS_Lab1_Chapter_1.zip?dl=0)
