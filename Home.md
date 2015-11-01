@@ -13,7 +13,7 @@
 
 * [JS Lab 3 Chapter 3, 4, 5, 6 & 7](https://www.dropbox.com/s/wdod3ezqwxncxd2/JS_Lab3_Chapters_3%2C4%2C5%2C6%2C7.zip?dl=0)
 
-* [JS Lab 4 Chapter 8, 9, 10 & 11]()
+* [JS Lab 4 Chapter 8, 9, 10 & 11] (https://www.dropbox.com/s/rhzxkey02le2e8i/JSLab4_ForStudents.zip?dl=0)
 
 # CSS 3 Assignments 
 
