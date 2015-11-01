@@ -1,7 +1,7 @@
 ##  Course Books
 
 
-* [Wiley: HTML and CSS]( https://www.dropbox.com/s/bwnqmm4d0lhi2w2/Wiley.HTML.and.CSS.Oct.2011.pdf?dl=0)
+* [HTML and CSS - Jon Duckett]( https://www.dropbox.com/s/bwnqmm4d0lhi2w2/Wiley.HTML.and.CSS.Oct.2011.pdf?dl=0)
 
 * [A Smarter Way to Learn JavaScript - Mark Myers](https://www.dropbox.com/s/piq2piqrwbo80y0/Smarter%20way%20to%20learn%20Javascript.pdf?dl=0)
 
@@ -28,7 +28,7 @@
 * [Chapter 13 Boxes](https://www.dropbox.com/s/4u1q20knyepwj7s/Chapter%2013%28Boxes%29Assignment.rar?dl=0)
 
 * [Chapter 14 List, Table and Forms](https://www.dropbox.com/s/1i6uxh6f7wz3prt/Chapter14%28List_Table_Forms%29Assignments.rar?dl=0)
-***
+
  #HTML5 Assignments 
 
 * [Chapter 1](https://www.dropbox.com/s/gwahy7k7ki9a62j/PageStructure.png?dl=0)
