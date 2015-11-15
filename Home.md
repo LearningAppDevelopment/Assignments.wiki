@@ -17,6 +17,10 @@
 
 * [JS Lab 4 Chapter 8, 9, 10 & 11] (https://www.dropbox.com/s/rhzxkey02le2e8i/JSLab4_ForStudents.zip?dl=0)
 
+* [JS Lab 5 Chapter 12 & 13] (https://www.dropbox.com/s/1t6pa7nrtmobpzy/JSLab5_ForStudents.zip?dl=0)
+
+* [JS Lab 6 Chapter 14, 15, 16 & 17] (https://www.dropbox.com/s/qi03b8cea03xs64/JSLab6_ForStudents.zip?dl=0)
+
 #CSS3 Assignments 
 
  * [Chapter 10 Introducing CSS](https://www.dropbox.com/s/yodgw4xygdrkun9/Chapter%2010%20%28Intro%29Assignment.rar?dl=0)
