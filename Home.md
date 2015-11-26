@@ -7,6 +7,11 @@
 
 * [Git Essentials] (https://www.dropbox.com/s/j5p79h9s2w2t7vw/Git%20Essentials.pdf?dl=0)
 
+# JavaScript Class Code
+
+* [JS All Chapters] (https://www.dropbox.com/sh/p2vysk2jtvl3mlr/AADadwaqo7DdBegybT1u6M2va?dl=0)
+
+
 # JavaScript Assignments
 
 * [JS Lab 1 Chapter 1] (https://www.dropbox.com/s/qjs7vb0m1ygs1mw/JS_Lab1_Chapter_1.zip?dl=0)
