@@ -11,6 +11,20 @@
 
 * [JS All Chapters] (https://www.dropbox.com/sh/p2vysk2jtvl3mlr/AADadwaqo7DdBegybT1u6M2va?dl=0)
 
+* [JS Lecture 1 Chapter 1] (https://www.dropbox.com/sh/1rcjq8zwny2d1kd/AABGAYow_uG0W5ZseUsd1_UNa?dl=0)
+
+* [JS Lecture 2 Chapter 2] (https://www.dropbox.com/sh/fq7hmpj5ogmv93b/AABpY_sEoxNN81ouElAaYkSma?dl=0)
+
+* [JS Lecture 3 Chapter 3, 4, 5, 6 & 7] (https://www.dropbox.com/sh/2denln1ir0rdksc/AACMsN9kyVlHh3q60YXqJm60a?dl=0)
+
+* [JS Lecture 4 Chapter 8, 9, 10 & 11] (https://www.dropbox.com/sh/tg4uxpigj1y9orq/AAAYMHPcqplo9siQlTvR_HCRa?dl=0)
+
+* [JS Lecture 5 Chapter 12 & 13] (https://www.dropbox.com/sh/mhicubjawjbvi3j/AABUbiddlLjdJwAJsN38FV0ua?dl=0)
+
+* [JS Lecture 6 Chapter 14, 15, 16 & 17] (https://www.dropbox.com/sh/b7hej27l2zzi25q/AACjILNVW5PPcfsX0FCqSCgCa?dl=0)
+
+* [JS Lecture 7 Chapter 18, 19 & 20] (https://www.dropbox.com/sh/s20t5vbuvo0etu5/AACIoBJ-MBWxws59Zr5_jJFAa?dl=0)
+
 
 # JavaScript Assignments
 
