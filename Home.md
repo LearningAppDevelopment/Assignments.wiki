@@ -15,15 +15,19 @@
 
 * [JS Lecture 2 Chapter 2] (https://www.dropbox.com/sh/fq7hmpj5ogmv93b/AABpY_sEoxNN81ouElAaYkSma?dl=0)
 
-* [JS Lecture 3 Chapter 3, 4, 5, 6 & 7] (https://www.dropbox.com/sh/2denln1ir0rdksc/AACMsN9kyVlHh3q60YXqJm60a?dl=0)
+* [JS Lecture 3 Chapter 3 to 7] (https://www.dropbox.com/sh/2denln1ir0rdksc/AACMsN9kyVlHh3q60YXqJm60a?dl=0)
 
-* [JS Lecture 4 Chapter 8, 9, 10 & 11] (https://www.dropbox.com/sh/tg4uxpigj1y9orq/AAAYMHPcqplo9siQlTvR_HCRa?dl=0)
+* [JS Lecture 4 Chapter 8 to 11] (https://www.dropbox.com/sh/tg4uxpigj1y9orq/AAAYMHPcqplo9siQlTvR_HCRa?dl=0)
 
 * [JS Lecture 5 Chapter 12 & 13] (https://www.dropbox.com/sh/mhicubjawjbvi3j/AABUbiddlLjdJwAJsN38FV0ua?dl=0)
 
-* [JS Lecture 6 Chapter 14, 15, 16 & 17] (https://www.dropbox.com/sh/b7hej27l2zzi25q/AACjILNVW5PPcfsX0FCqSCgCa?dl=0)
+* [JS Lecture 6 Chapter 14 to 17] (https://www.dropbox.com/sh/b7hej27l2zzi25q/AACjILNVW5PPcfsX0FCqSCgCa?dl=0)
 
-* [JS Lecture 7 Chapter 18, 19 & 20] (https://www.dropbox.com/sh/s20t5vbuvo0etu5/AACIoBJ-MBWxws59Zr5_jJFAa?dl=0)
+* [JS Lecture 7 Chapter 18 to 20] (https://www.dropbox.com/sh/s20t5vbuvo0etu5/AACIoBJ-MBWxws59Zr5_jJFAa?dl=0)
+
+* [JS Lecture 8 Chapter 21 to 25] (https://www.dropbox.com/sh/svlxd2xnb0djjlb/AABX0XNQOjxNDa-eN1HyPpaja?dl=0)
+
+* [JS Lecture 9 Chapter 26 to 34] (https://www.dropbox.com/sh/wpmrkhnuhhnzfi7/AABfczdPJJqsLjdWXTiSLZi0a?dl=0)
 
 
 # JavaScript Assignments
