@@ -48,6 +48,9 @@
 
 * [JS Lab 8 Chapter 21 to 34] (https://www.dropbox.com/s/xvv6022lgle14dm/JSLab8_ForStudents.zip?dl=0)
 
+* [JS Lab 9 Chapter 35 to 38] (https://www.dropbox.com/s/r5hu1kvat2qd1uw/JSLab9_ForStudents.zip?dl=0)
+
+
 #CSS3 Assignments 
 
  * [Chapter 10 Introducing CSS](https://www.dropbox.com/s/yodgw4xygdrkun9/Chapter%2010%20%28Intro%29Assignment.rar?dl=0)
