@@ -48,9 +48,9 @@
 
 * [JS Lab 7 Chapter 18, 19 & 20] (https://www.dropbox.com/s/rh327q7ufr8saig/JSLab7_ForStudents.zip?dl=0)
 
-* [JS Lab 8 & 9 Chapter 21 to 34] (https://www.dropbox.com/s/xvv6022lgle14dm/JSLab8_ForStudents.zip?dl=0)
+* [JS Lab 8 Chapter 21 to 34] (https://www.dropbox.com/s/xvv6022lgle14dm/JSLab8_ForStudents.zip?dl=0)
 
-* [JS Lab 10 Chapter 35 to 38] (https://www.dropbox.com/s/r5hu1kvat2qd1uw/JSLab9_ForStudents.zip?dl=0)
+* [JS Lab 9 Chapter 35 to 38] (https://www.dropbox.com/s/r5hu1kvat2qd1uw/JSLab9_ForStudents.zip?dl=0)
 
 
 #CSS3 Assignments 
