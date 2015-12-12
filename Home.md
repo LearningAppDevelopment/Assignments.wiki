@@ -29,6 +29,8 @@
 
 * [JS Lecture 9 Chapter 26 to 34] (https://www.dropbox.com/sh/wpmrkhnuhhnzfi7/AABfczdPJJqsLjdWXTiSLZi0a?dl=0)
 
+* [JS Lecture 10 Chapter 35 to 39] (https://www.dropbox.com/sh/4uhz9e3ob8xwxrm/AAC8WsbkTsqE1CBsHIzvxTP8a?dl=0)
+
 
 # JavaScript Assignments
 
