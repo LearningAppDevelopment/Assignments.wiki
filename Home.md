@@ -31,6 +31,10 @@
 
 * [JS Lecture 10 Chapter 35 to 38] (https://www.dropbox.com/sh/4uhz9e3ob8xwxrm/AAC8WsbkTsqE1CBsHIzvxTP8a?dl=0)
 
+* [JS Lecture 11 Chapter 39 to 44] (https://www.dropbox.com/sh/bgoflr77ztw78rf/AAD2aIPLS6PZEYrf3FfR5FhFa?dl=0)
+
+* [JS Lecture 12 Chapter 45 to 51] (https://www.dropbox.com/sh/eofhsvz0tl9hhlz/AABmI50QYd_TVltK5uRDUKf8a?dl=0)
+
 
 # JavaScript Assignments
 
