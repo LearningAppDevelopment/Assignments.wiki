@@ -1,6 +1,3 @@
-![Important Announcement for Module A students](https://www.facebook.com/photo.php?fbid=10153467853112762&set=gm.991705944205035&type=3&theater)
-
-
 ##  Course Books
 
 
