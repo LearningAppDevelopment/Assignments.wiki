@@ -39,6 +39,7 @@
 
 * [JS Lecture 14 Chapter 58 to 68] (https://www.dropbox.com/sh/vtood384q8ajobo/AAAxzLx2qrUWuCocovsOp6KIa?dl=0)
 
+
 # JavaScript Assignments
 
 * [JS Lab 1 Chapter 1] (https://www.dropbox.com/s/qjs7vb0m1ygs1mw/JS_Lab1_Chapter_1.zip?dl=0)
@@ -60,6 +61,8 @@
 * [JS Lab 9 Chapter 35 to 38] (https://www.dropbox.com/s/r5hu1kvat2qd1uw/JSLab9_ForStudents.zip?dl=0)
 
 * [JS Lab 10 Chapter 39 to 44] (https://www.dropbox.com/s/lhfag450ik9wfna/JSLab10_ForStudents.zip?dl=0)
+
+* [JS Lab 11 Chapter 45 to 51] (https://www.dropbox.com/s/dnhlyorffl5qn8i/JSLab11_ForStudents.zip?dl=0)
 
 
 #CSS3 Assignments 
