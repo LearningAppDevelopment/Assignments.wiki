@@ -35,6 +35,9 @@
 
 * [JS Lecture 12 Chapter 45 to 51] (https://www.dropbox.com/sh/eofhsvz0tl9hhlz/AABmI50QYd_TVltK5uRDUKf8a?dl=0)
 
+* [JS Lecture 13 Chapter 52 to 57] (https://www.dropbox.com/sh/cvkst88s3cphk2g/AABhkkst2dVRQJjaZUOr0jgKa?dl=0)
+
+* [JS Lecture 14 Chapter 58 to 68] (https://www.dropbox.com/sh/vtood384q8ajobo/AAAxzLx2qrUWuCocovsOp6KIa?dl=0)
 
 # JavaScript Assignments
 
