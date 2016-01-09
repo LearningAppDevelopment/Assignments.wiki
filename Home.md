@@ -64,6 +64,8 @@
 
 * [JS Lab 11 Chapter 45 to 51] (https://www.dropbox.com/s/dnhlyorffl5qn8i/JSLab11_ForStudents.zip?dl=0)
 
+* [JS Lab 12 Chapter 58 to 68] (https://www.dropbox.com/s/ai7oavlfsxmhmvd/JSLab12_ForStudents.zip?dl=0)
+
 
 #CSS3 Assignments 
 
