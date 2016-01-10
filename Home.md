@@ -39,6 +39,8 @@
 
 * [JS Lecture 14 Chapter 58 to 68] (https://www.dropbox.com/sh/vtood384q8ajobo/AAAxzLx2qrUWuCocovsOp6KIa?dl=0)
 
+* [JS Lecture 15 Chapter 69 to 75] (https://www.dropbox.com/sh/ewm8uvqkbatyrhp/AABucUxlfdD_waOw3_0_xz67a?dl=0)
+
 
 # JavaScript Assignments
 
