@@ -41,6 +41,10 @@
 
 * [JS Lecture 15 Chapter 69 to 75] (https://www.dropbox.com/sh/ewm8uvqkbatyrhp/AABucUxlfdD_waOw3_0_xz67a?dl=0)
 
+* [JS Lecture 16 Chapter 76 to 81] (https://www.dropbox.com/sh/eltj4ytvx5rsx1d/AAC99pH6JprV_YIOOVfKNGcqa?dl=0)
+
+* [JS Lecture 17 Chapter 82 to 89] (https://www.dropbox.com/sh/v55og05dxabxbe2/AAABYgduy5YcPXM3AToUHSvra?dl=0)
+
 
 # JavaScript Assignments
 
