@@ -72,7 +72,7 @@
 
 * [JS Lab 12 Chapter 58 to 68] (https://www.dropbox.com/s/ai7oavlfsxmhmvd/JSLab12_ForStudents.zip?dl=0)
 
-* [JS Lab 13 ] (https://www.dropbox.com/s/ymqmgclfd2onyyr/JSLab13_ForStudents.zip?dl=0)
+* [JS Lab 13 Chapter 69 to 75] (https://www.dropbox.com/s/ymqmgclfd2onyyr/JSLab13_ForStudents.zip?dl=0)
 
 #CSS3 Assignments 
 
