@@ -12,6 +12,10 @@
 # BootStrap Assignments
 
 * [BootStrap Lab 1 ] (https://www.dropbox.com/s/5udir6m7pv1wdzh/lab1_Assignment.jpg?dl=0)
+
+* [BootStrap Lab 2 ] (https://www.dropbox.com/sh/3v31e186a4beps5/AABiBgSModXd55EMbKcGG4Hpa?dl=0)
+
+
 # JavaScript Class Code
 
 * [JS All Chapters] (https://www.dropbox.com/sh/p2vysk2jtvl3mlr/AADadwaqo7DdBegybT1u6M2va?dl=0)
